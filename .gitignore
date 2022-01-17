@@ -1,0 +1,14 @@
+target/
+*.class
+*.jar
+*.war
+*.ear
+.mvn/
+!.mvn/wrapper/maven-wrapper.jar
+.idea/
+*.iml
+node_modules/
+dist/
+.env
+.DS_Store
+Thumbs.db
